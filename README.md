@@ -1,8 +1,8 @@
-# catch-every-missing-invoice-number
+# catch-every-double-booking
 
-[![make.fun · u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890](https://make.fun/badge/u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890.svg)](https://make.fun/bounty/u-jackxyz72-find-every-missing-inuke-number-abcdef1234567890?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890)
-[![rank](https://make.fun/badge/u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890/GGOY123/catch-every-missing-invoice-number/rank.svg)](https://make.fun/bounty/u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890)
-[![reward](https://make.fun/badge/u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890/GGOY123/catch-every-missing-invoice-number/reward.svg)](https://make.fun/bounty/u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-find-every-missing-invoice-number-abcdef1234567890)
+[![make.fun · u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684.svg)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![rank](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/GGOY123/catch-every-double-booking/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![reward](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/GGOY123/catch-every-double-booking/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
 
 ## Entry Text
 
